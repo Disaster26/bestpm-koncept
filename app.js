@@ -46,13 +46,16 @@
   var f=document.querySelector('form.zap');
   if(f)f.addEventListener('submit',function(e){e.preventDefault();var i=f.querySelector('.info-pokaz');if(i)i.classList.add('widac');});
 
-  // zgody
-  var z=document.querySelector('.zgody'),k='bestpm-zgody';
-  if(z)z.querySelectorAll('button').forEach(function(x){x.addEventListener('click',function(){try{localStorage.setItem(k,x.dataset.z);}catch(e){}z.hidden=true;});});
-
-  // mapa Google dopiero po kliknieciu
+  // mapa Google: od razu po zgodzie na cookies, bez zgody po kliknieciu
   var mp=document.querySelector('.mapa[data-mapa]');
-  if(mp){var mb=mp.querySelector('button');if(mb)mb.addEventListener('click',function(){var f=document.createElement('iframe');f.src=mp.dataset.mapa;f.title='Mapa: ul. Ptasi Raj 3, Warszawa';f.referrerPolicy='no-referrer-when-downgrade';mp.innerHTML='';mp.appendChild(f);});}
+  function pokazMape(){if(!mp||mp.querySelector('iframe'))return;var f=document.createElement('iframe');f.src=mp.dataset.mapa;f.title='Mapa: ul. Ptasi Raj 3, Warszawa';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;mp.innerHTML='';mp.appendChild(f);mp.classList.add('wczytana');}
+  if(mp){var mb=mp.querySelector('button');if(mb)mb.addEventListener('click',pokazMape);}
+
+  // zgody
+  var z=document.querySelector('.zgody'),k='bestpm-zgody',zap=null;
+  try{zap=localStorage.getItem(k);}catch(e){}
+  if(zap==='wszystkie')pokazMape();
+  if(z)z.querySelectorAll('button').forEach(function(x){x.addEventListener('click',function(){try{localStorage.setItem(k,x.dataset.z);}catch(e){}z.hidden=true;if(x.dataset.z==='wszystkie')pokazMape();});});
 
   var r=document.querySelectorAll('[data-rok]');r.forEach(function(x){x.textContent=new Date().getFullYear();});
 })();
