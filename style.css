@@ -33,7 +33,9 @@ p{margin:0 0 1em}
 .nav a[aria-current=page]::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:3.5px;border-radius:2px;background:var(--blue)}
 .jez{display:flex;align-items:center;gap:5px;font:600 13.5px/1 Montserrat,sans-serif;color:var(--mut)}
 .jez .akt{color:var(--ink)}
-.jez a{color:var(--mut);text-decoration:none;cursor:default}
+.jez a{color:var(--mut);text-decoration:none}
+.jez a:hover,.jez a:focus-visible{color:var(--blue-t)}
+.jez-m a{color:var(--mut);text-decoration:none}
 .tel{display:inline-flex;align-items:center;gap:9px;font:600 15px/1 Montserrat,sans-serif;color:#fff;background:var(--navy);text-decoration:none;padding:14px 18px;white-space:nowrap}
 .tel:hover{background:var(--blue-t)}
 .burger{display:none}

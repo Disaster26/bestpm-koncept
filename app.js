@@ -48,7 +48,7 @@
 
   // mapa Google: od razu po zgodzie na cookies, bez zgody po kliknieciu
   var mp=document.querySelector('.mapa[data-mapa]');
-  function pokazMape(){if(!mp||mp.querySelector('iframe'))return;var f=document.createElement('iframe');f.src=mp.dataset.mapa;f.title='Mapa: ul. Ptasi Raj 3, Warszawa';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;mp.innerHTML='';mp.appendChild(f);mp.classList.add('wczytana');}
+  function pokazMape(){if(!mp||mp.querySelector('iframe'))return;var f=document.createElement('iframe');f.src=mp.dataset.mapa;f.title=document.documentElement.lang==='en'?'Map: ul. Ptasi Raj 3, Warsaw':'Mapa: ul. Ptasi Raj 3, Warszawa';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;mp.innerHTML='';mp.appendChild(f);mp.classList.add('wczytana');}
   if(mp){var mb=mp.querySelector('button');if(mb)mb.addEventListener('click',pokazMape);}
 
   // zgody
