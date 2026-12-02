@@ -40,8 +40,8 @@ p{margin:0 0 1em}
 .tel:hover{background:var(--blue-t)}
 .burger{display:none}
 
-.btn{display:inline-flex;align-items:center;gap:12px;font:600 16px/1 Montserrat,sans-serif;text-decoration:none;padding:18px 26px;background:var(--blue);color:#fff;border:2px solid var(--blue);cursor:pointer;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-right:36px}
-.btn:hover{background:var(--blue-t);border-color:var(--blue-t)}
+.btn{display:inline-flex;align-items:center;gap:12px;font:600 16px/1 Montserrat,sans-serif;text-decoration:none;padding:18px 26px;background:var(--blue-t);color:#fff;border:2px solid var(--blue-t);cursor:pointer;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-right:36px}
+.btn:hover{background:var(--navy);border-color:var(--navy)}
 .btn:hover .arr{transform:translateX(3px)}
 .btn.jasny{background:#fff;color:var(--navy);border-color:#fff}
 .btn.jasny:hover{background:#dcebfa;border-color:#dcebfa}
