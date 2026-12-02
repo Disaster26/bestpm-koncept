@@ -89,6 +89,7 @@ p{margin:0 0 1em}
 .etapy li:nth-child(3){background:#c4d6e8}
 .etapy li:nth-child(4){background:var(--navy);color:#fff}
 .etapy li span{display:block;font-size:13px;color:var(--blue-t);margin-bottom:6px}
+.etapy li:nth-child(2) span,.etapy li:nth-child(3) span{color:#0a5596}
 .etapy li:nth-child(4) span{color:#7cc0f7}
 
 .sektory{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
