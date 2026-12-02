@@ -192,8 +192,10 @@ p{margin:0 0 1em}
 .mapa.wczytana{padding:0;display:block}
 .mapa-info{margin:0;max-width:30em;font-size:14px;line-height:1.5;color:var(--mut)}
 .mapa-info a{color:var(--blue-t);font-weight:600;white-space:nowrap}
-.ph-foto{margin:40px 0 0;position:relative}
-.ph-foto img{display:block;width:100%;height:auto;max-width:1774px;box-shadow:0 24px 60px rgba(4,18,31,.45)}
+/* Kontakt: male zdjecie zespolu jako ikonka; powrot do wersji bez zdjecia = usunac img.ph-ikona */
+.ph-rzad{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:40px}
+.ph-tekst h1{margin-bottom:0}
+.ph-ikona{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 30px rgba(4,18,31,.45)}
 .mapa-btn{display:inline-flex;align-items:center;gap:12px;font:600 15px/1 Montserrat,sans-serif;background:#fff;color:var(--navy);border:1px solid var(--line);padding:16px 22px;cursor:pointer}
 .zap{background:var(--grey);padding:40px 40px 34px}
 .zap h2{font-size:28px}
@@ -277,7 +279,8 @@ body{font-size:16.5px}
 .dwa-pola{grid-template-columns:1fr;gap:0}
 .dane dl{grid-template-columns:90px 1fr}
 .podhero{padding:56px 0 50px}
-.ph-foto{margin-top:28px}
+.ph-rzad{grid-template-columns:minmax(0,1fr) auto;gap:20px}
+.ph-ikona{width:76px;height:76px;border-width:2px}
 .ph-ch{width:240px;height:240px;right:-60px;top:auto;bottom:-40px;transform:none}
 .cytat{padding-left:0;padding-top:44px}
 .stopka-siatka{grid-template-columns:1fr 1fr;gap:30px}
