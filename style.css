@@ -61,7 +61,8 @@ p{margin:0 0 1em}
 .haslo span{position:relative;font:500 15px/1 Montserrat,sans-serif;color:#fff;padding:16px 34px 16px 22px;background:rgba(12,43,70,.72);clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%);margin-right:-10px}
 .haslo span:first-child{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%);padding-left:18px}
 .haslo span:nth-child(2){background:rgba(24,139,232,.55)}
-.haslo span:nth-child(3){background:var(--blue)}
+.haslo span:nth-child(3){background:var(--blue-t)}
+.haslo span:nth-child(3) b{opacity:.92}
 .haslo b{font-weight:500;opacity:.8;margin-right:5px}
 
 /* sekcje */
@@ -159,7 +160,7 @@ p{margin:0 0 1em}
 .bez-foto .k-tekst h3{color:#fff}
 .bez-foto .k-tekst p{color:#cbdaea}
 .bez-foto .k-tekst .miejsce{color:#9ccdf7}
-.bez-foto .rola{background:var(--blue)}
+.bez-foto .k-tekst .rola{background:var(--blue-t);color:#fff}
 .k-bez{display:flex;align-items:center;justify-content:space-between;padding:26px 28px 0}
 .k-bez span{font:700 15px/1 Montserrat,sans-serif;color:#7cc0f7}
 .k-bez .ch{width:44px;height:32px}
